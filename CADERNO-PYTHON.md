@@ -5,6 +5,17 @@
 
 
 ### comandos
-*cmd
-*python--version
-*>>> exit()
+ `cmd`
+`python--version`
+* >>> 
+`exit()`
+
+
+indentação:
+`_if 5>2:`
+` _print("cinco é maior que dois")_`
+
+
+se **(`if`) **cinco for  maior (`>`) que dois então (`:`)
+
+imprimi-se na tela (`print`) cinco é maior que dois 
