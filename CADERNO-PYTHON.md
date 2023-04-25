@@ -5,15 +5,15 @@
 
 
 ### comandos
- `cmd`
-`python--version`
-* >>> 
-`exit()`
+ `cmd` <br/>
+`python--version`<br/>
+* >>> <br/>
+`exit()`<br/>
 
 
 indentação:
-`_if 5>2:`
-` _print("cinco é maior que dois")_`
+`_if 5>2:`<br/>
+` _print("cinco é maior que dois")_`<br/>
 
 se **(`if`) **cinco for  maior (`>`) que dois então (`:`)
 
@@ -22,9 +22,9 @@ imprimi-se na tela (`print`) cinco é maior que dois
 
 # multiplicador
 
-`num1=input("digite um numero:")`
-`num2=input("digite outro numero")`
-`x=int(num1)`
-`y=int(num2)`
-`resultado=x*y`
-`print(resultado)5`
+`num1=input("digite um numero:")`<br/>
+`num2=input("digite outro numero")`<br/>
+`x=int(num1)`<br/>
+`y=int(num2)`<br/>
+`resultado=x*y`<br/>
+`print(resultado)5`<br/>
