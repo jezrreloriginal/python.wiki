@@ -15,6 +15,10 @@ indentação:
 `_if 5>2:`
 ` _print("cinco é maior que dois")_`
 
+se **(`if`) **cinco for  maior (`>`) que dois então (`:`)
+
+imprimi-se na tela (`print`) cinco é maior que dois 
+
 
 # multiplicador
 
@@ -24,10 +28,3 @@ indentação:
 `y=int(num2)`
 `resultado=x*y`
 `print(resultado)5`
-
-
-
-
-se **(`if`) **cinco for  maior (`>`) que dois então (`:`)
-
-imprimi-se na tela (`print`) cinco é maior que dois 
