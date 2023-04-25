@@ -7,7 +7,7 @@
 ### comandos
  `cmd` <br/>
 `python--version`<br/>
-* >>> <br/>
+ >>> <br/>
 `exit()`<br/>
 
 
