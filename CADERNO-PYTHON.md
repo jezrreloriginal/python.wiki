@@ -16,6 +16,18 @@ indentação:
 ` _print("cinco é maior que dois")_`
 
 
+# multiplicador
+
+`num1=input("digite um numero:")`
+`num2=input("digite outro numero")`
+`x=int(num1)`
+`y=int(num2)`
+`resultado=x*y`
+`print(resultado)5`
+
+
+
+
 se **(`if`) **cinco for  maior (`>`) que dois então (`:`)
 
 imprimi-se na tela (`print`) cinco é maior que dois 
