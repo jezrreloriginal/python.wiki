@@ -30,7 +30,7 @@ imprimi-se na tela (`print`) cinco é maior que dois
 `print(resultado)5`<br/>
 
 
-##  - Game RENPY<br/>
+##  GAME RENPY<br/>
 
 Questões:<br/>
 
