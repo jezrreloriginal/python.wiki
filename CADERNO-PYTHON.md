@@ -32,6 +32,7 @@ imprimi-se na tela (`print`) cinco é maior que dois
 
 ##  GAME RENPY<br/>
 
+![](https://o.remove.bg/downloads/7bfe8b34-a23e-4cf0-ae6b-1be651b96236/OIP-removebg-preview.png)
 Questões:<br/>
 
 
@@ -62,17 +63,6 @@ R: é preciso anunciar qual personagem vai falar usando comando: <br/>
 em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de  aspas a fala 
 
 #4-
-
-![](https://o.remove.bg/downloads/7bfe8b34-a23e-4cf0-ae6b-1be651b96236/OIP-removebg-preview.png)
-
-
-
-
-
-
-
-
-
 
 menu:
 
