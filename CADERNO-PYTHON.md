@@ -113,7 +113,7 @@ EXEMPLO: `C = 5 * ((F-32) / 9).`<br/>
 `resultado = 5 * (( x - 32) / 9)`<br/>
 `print("A temperatura é :", resultado ,"º" )`<br/>
 
-## 5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante <br/>
+**5.3** - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante <br/>
 
 `letrinha=input("digite uma letra :\n")`<br/>
 `if letrinha=="a":`<br/>
