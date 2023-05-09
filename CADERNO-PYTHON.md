@@ -88,3 +88,37 @@ label choco2
 
 
     "And so, we become a visual novel creating duo."
+
+# 5 - Exercícios Python <br/>
+**5.1** - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].<br/>
+
+**CÓDIGO**<br/>
+
+`print ("Nomes Bom dia!")`<br/>
+`idnome=input ("digite seu nome:")`<br/>
+`print("Bem-Vinde!", idnome)`<br/>
+
+**5.2** - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius. 
+EXEMPLO: `C = 5 * ((F-32) / 9).`<br/>
+
+`print ("CALCULE A TEMPERATURA")`<br/>
+`num1=input ("digite A TEMPERATURA EM FAHRENHEIT:")`<br/>
+`x=float (num1)`<br/>
+`resultado = 5 * (( x - 32) / 9)`<br/>
+`print("A temperatura é :", resultado ,"º" )`<br/>
+
+## 5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante <br/>
+
+`letrinha=input("digite uma letra :\n")`<br/>
+`if letrinha=="a":`<br/>
+    ` print ("voce digitou uma vogal")  `<br/>
+`elif letrinha=="e":`<br/>
+`     print("voce digitou uma vogal")`<br/>
+`elif letrinha=="i":`<br/>
+`     print ("voce digitou uma vogal")`<br/>
+`elif letrinha=="o":`<br/>
+`     print ("voce digitou uma vogal")`<br/>
+`elif letrinha=="u":`<br/>
+`     print ("voce digitou uma vogal")`<br/>
+`else:`<br/>
+`      print("voce digitou uma uma consoante ")<br/>     `
