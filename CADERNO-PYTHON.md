@@ -28,7 +28,7 @@ imprimi-se na tela (`print`) cinco é maior que dois
 `print(resultado)5`<br/>
 
 
-##  GAME RENPY<br/>
+##  game ren'py <br/>
 ![](https://cdna.artstation.com/p/assets/images/images/047/635/026/medium/ryan-grady-everyoneinthehut.jpg?1648059993)
 
 
@@ -90,7 +90,7 @@ label choco2
 
     "And so, we become a visual novel creating duo."
 
-# 5 - Exercícios Python <br/>
+# 5 - exercícios python <br/>
 ![](https://cdnb.artstation.com/p/assets/images/images/055/182/139/large/alan-field-render-2.jpg?1666305335)
 
 
