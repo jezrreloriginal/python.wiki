@@ -1,6 +1,6 @@
 # CADERNO PYTHON <br/>
-![](https://www.artstation.com/artwork/xl3Nm)
 
+![](https://cdna.artstation.com/p/assets/images/images/006/113/874/medium/ian-llanas-androidhacker.jpg?1496154421)
 
 ### comandos
  `cmd` <br/>
@@ -29,8 +29,9 @@ imprimi-se na tela (`print`) cinco é maior que dois
 
 
 ##  GAME RENPY<br/>
+![](https://cdna.artstation.com/p/assets/images/images/047/635/026/medium/ryan-grady-everyoneinthehut.jpg?1648059993)
 
-![](https://o.remove.bg/downloads/7bfe8b34-a23e-4cf0-ae6b-1be651b96236/OIP-removebg-preview.png)
+
 Questões:<br/>
 
 
@@ -90,6 +91,11 @@ label choco2
     "And so, we become a visual novel creating duo."
 
 # 5 - Exercícios Python <br/>
+
+
+
+
+
 **5.1** - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].<br/>
 
 **CÓDIGO**<br/>
