@@ -90,7 +90,7 @@ label choco2
 
     "And so, we become a visual novel creating duo."
 
- 5 -###  exercícios python <br/>
+ ### exercícios python <br/>
 ![](https://cdnb.artstation.com/p/assets/images/images/055/182/139/large/alan-field-render-2.jpg?1666305335)
 
 
